@@ -51,11 +51,11 @@ story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor('#cbd5e
 story.append(Paragraph("PROJECTS", heading_style))
 story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor('#cbd5e1'), spaceBefore=2, spaceAfter=2))
 
-story.append(Paragraph("<b>1. AirChord Studio — Real-Time Hand Gesture Synthesizer 🖐️</b> (<a href='https://github.com/Alexcvarghese/open_cam_music' color='#0284c7'><u>github.com/Alexcvarghese/open_cam_music</u></a>)", bold_style))
+story.append(Paragraph("<b>1. AirChord Studio — Real-Time Hand Gesture Synthesizer 🖐️</b> [<a href='https://alexcvarghese.github.io/open_cam_music/' color='#059669'><u>Live Demo</u></a> | <a href='https://github.com/Alexcvarghese/open_cam_music' color='#0284c7'><u>GitHub</u></a>]", bold_style))
 story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;Computer vision musical instrument tracking 21 skeletal hand landmarks via MediaPipe Hands to synthesize polyphonic chords and filters using Web Audio API.", body_style))
 story.append(Spacer(1, 1))
 
-story.append(Paragraph("<b>2. Alexa Player — Smart Audio Analyzer & Keyboard Guide 🎹</b> (<a href='https://github.com/Alexcvarghese/alexa-player' color='#0284c7'><u>github.com/Alexcvarghese/alexa-player</u></a>)", bold_style))
+story.append(Paragraph("<b>2. Alexa Player — Smart Audio Analyzer & Keyboard Guide 🎹</b> [<a href='https://alexcvarghese.github.io/alexa-player/' color='#059669'><u>Live Demo</u></a> | <a href='https://github.com/Alexcvarghese/alexa-player' color='#0284c7'><u>GitHub</u></a>]", bold_style))
 story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;Intelligent audio MIR web app extracting song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer.", body_style))
 story.append(Spacer(1, 1))
 

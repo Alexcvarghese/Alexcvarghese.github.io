@@ -74,14 +74,14 @@ resume_html = """<!DOCTYPE html>
   <h2>Projects</h2>
   <div>
     <div class="job-title">1. AirChord Studio — Real-Time Hand Gesture Synthesizer 🖐️🎶</div>
-    <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/open_cam_music" target="_blank">github.com/Alexcvarghese/open_cam_music</a></div>
+    <div class="institution">Live App: <a href="https://alexcvarghese.github.io/open_cam_music/" target="_blank">alexcvarghese.github.io/open_cam_music/</a> | GitHub: <a href="https://github.com/Alexcvarghese/open_cam_music" target="_blank">github.com/Alexcvarghese/open_cam_music</a></div>
     <ul>
       <li>High-performance, zero-latency computer vision musical instrument. Tracks 21 hand landmarks in real time using MediaPipe Hands and continuously synthesizes rich polyphonic chords and audio filters using Web Audio API with DroidCam phone webcam support.</li>
     </ul>
   </div>
   <div>
     <div class="job-title">2. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide 🎹</div>
-    <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/alexa-player" target="_blank">github.com/Alexcvarghese/alexa-player</a></div>
+    <div class="institution">Live App: <a href="https://alexcvarghese.github.io/alexa-player/" target="_blank">alexcvarghese.github.io/alexa-player/</a> | GitHub: <a href="https://github.com/Alexcvarghese/alexa-player" target="_blank">github.com/Alexcvarghese/alexa-player</a></div>
     <ul>
       <li>Intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer highlighting key fingerings in real time.</li>
     </ul>
@@ -156,9 +156,9 @@ EDUCATION
 • 10th Standard (SSLC) — St George HSS, Muttar (2020 – 2021, Score: Full A+)
 
 PROJECTS
-1. AirChord Studio — Real-Time Hand Gesture Synthesizer (github.com/Alexcvarghese/open_cam_music)
+1. AirChord Studio — Real-Time Hand Gesture Synthesizer (Live: alexcvarghese.github.io/open_cam_music/ | GitHub: github.com/Alexcvarghese/open_cam_music)
    - Zero-latency computer vision musical instrument tracking 21 skeletal hand landmarks via MediaPipe Hands to synthesize polyphonic chord progressions via Web Audio API.
-2. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide (github.com/Alexcvarghese/alexa-player)
+2. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide (Live: alexcvarghese.github.io/alexa-player/ | GitHub: github.com/Alexcvarghese/alexa-player)
    - Intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer.
 3. VibePlayer — Media & Audio Player Application (github.com/Alexcvarghese/vibeplayer)
    - Modern audio player with playlist management, custom audio visualizer, and multi-format playback controls.

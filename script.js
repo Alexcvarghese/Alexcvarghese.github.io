@@ -289,8 +289,8 @@ function initConsole() {
 `,
     projects: `
 <div class="text-zinc-300 space-y-1.5">
-  <div>1. <strong class="text-white">AirChord Studio</strong>: AI Hand Gesture Synthesizer using MediaPipe & Web Audio (<a href="https://github.com/alexcvarghese/open_cam_music" target="_blank" class="text-blue-400 underline">github</a>)</div>
-  <div>2. <strong class="text-white">Alexa Player</strong>: Audio MIR & 3D Virtual Piano Guide (<a href="https://github.com/alexcvarghese/alexa-player" target="_blank" class="text-blue-400 underline">github</a>)</div>
+  <div>1. <strong class="text-white">AirChord Studio</strong>: AI Hand Gesture Synthesizer (<a href="https://alexcvarghese.github.io/open_cam_music/" target="_blank" class="text-emerald-400 underline">live demo</a> • <a href="https://github.com/alexcvarghese/open_cam_music" target="_blank" class="text-blue-400 underline">github</a>)</div>
+  <div>2. <strong class="text-white">Alexa Player</strong>: Audio MIR & 3D Virtual Piano Guide (<a href="https://alexcvarghese.github.io/alexa-player/" target="_blank" class="text-emerald-400 underline">live demo</a> • <a href="https://github.com/alexcvarghese/alexa-player" target="_blank" class="text-blue-400 underline">github</a>)</div>
   <div>3. <strong class="text-white">VibePlayer</strong>: Audio player with real-time visualizers (<a href="https://github.com/alexcvarghese/vibeplayer" target="_blank" class="text-blue-400 underline">github</a>)</div>
   <div>4. <strong class="text-white">AQI Predictor</strong>: ML Web App built at Akira Software Solutions (<a href="https://github.com/alexcvarghese/Air-Quality-Model-" target="_blank" class="text-blue-400 underline">github</a>)</div>
   <div>5. <strong class="text-white">AGRIGO</strong>: Agricultural management web platform with weather APIs</div>
