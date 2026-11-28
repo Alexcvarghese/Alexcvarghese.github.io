@@ -1,4 +1,4 @@
-# Python script to generate resume files with 5 distinct projects (Alexa Player, VibePlayer, AQI Model, AGRIGO, Fly-Vezhambal)
+# Python script to generate resume files with 6 distinct projects (AirChord Studio, Alexa Player, VibePlayer, AQI Model, AGRIGO, Fly-Vezhambal)
 
 resume_html = """<!DOCTYPE html>
 <html lang="en">
@@ -36,13 +36,13 @@ resume_html = """<!DOCTYPE html>
   <div class="contact-info">
     📧 <a href="mailto:alexcvarghese777@gmail.com">alexcvarghese777@gmail.com</a> | 📞 +91 9747315186 | 📍 Alappuzha, Kuttanad, Kerala<br>
     🔗 LinkedIn: <a href="https://www.linkedin.com/in/alex-c-varghese-038581358/" target="_blank">alex-c-varghese-038581358</a> | 
-    💻 GitHub: <a href="https://github.com/ALEX2k5-777" target="_blank">ALEX2k5-777</a> | 
-    🌐 Portfolio: <a href="https://alex2k5-777.github.io" target="_blank">alex2k5-777.github.io</a>
+    💻 GitHub: <a href="https://github.com/Alexcvarghese" target="_blank">Alexcvarghese</a> | 
+    🌐 Portfolio: <a href="https://alexcvarghese.github.io" target="_blank">alexcvarghese.github.io</a>
   </div>
 
   <h2>Summary</h2>
   <p>
-    Motivated MCA student at Amal Jyothi College of Engineering (BCA Graduate from Saintgits College of Applied Science). Winner of i_hack 4.0 Hackathon at Saintgits College. Experienced in software & mobile game development, audio MIR processing, ML web applications, and predictive data models. Strong foundation in Python, C++, Java, JavaScript, and Web Audio APIs.
+    Motivated MCA student at Amal Jyothi College of Engineering (BCA Graduate from Saintgits College of Applied Science). Winner of i_hack 4.0 Hackathon at Saintgits College. Experienced in AI computer vision, software & mobile game development, audio MIR processing, ML web applications, and predictive data models. Strong foundation in Python, C++, Java, JavaScript, MediaPipe, and Web Audio APIs.
   </p>
 
   <h2>Education</h2>
@@ -73,45 +73,53 @@ resume_html = """<!DOCTYPE html>
 
   <h2>Projects</h2>
   <div>
-    <div class="job-title">1. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide 🎹</div>
-    <div class="institution">GitHub: <a href="https://github.com/ALEX2k5-777/alexa-player" target="_blank">github.com/ALEX2k5-777/alexa-player</a></div>
+    <div class="job-title">1. AirChord Studio — Real-Time Hand Gesture Synthesizer 🖐️🎶</div>
+    <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/open_cam_music" target="_blank">github.com/Alexcvarghese/open_cam_music</a></div>
     <ul>
-      <li>Developed an intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer highlighting key fingerings in real time.</li>
+      <li>High-performance, zero-latency computer vision musical instrument. Tracks 21 hand landmarks in real time using MediaPipe Hands and continuously synthesizes rich polyphonic chords and audio filters using Web Audio API with DroidCam phone webcam support.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">2. VibePlayer — Media & Audio Player Application 🎵</div>
-    <div class="institution">GitHub: <a href="https://github.com/ALEX2k5-777/vibeplayer" target="_blank">github.com/ALEX2k5-777/vibeplayer</a></div>
+    <div class="job-title">2. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide 🎹</div>
+    <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/alexa-player" target="_blank">github.com/Alexcvarghese/alexa-player</a></div>
     <ul>
-      <li>Developed a modern audio and media player application designed for seamless playback, playlist organization, and custom audio visualizer controls.</li>
+      <li>Intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer highlighting key fingerings in real time.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">3. Air Quality Index (AQI) Prediction Web App 🍃</div>
-    <div class="institution">Akira Software Solutions Pvt Ltd, Technopark - Trivandrum | GitHub: <a href="https://github.com/ALEX2k5-777/Air-Quality-Model-" target="_blank">github.com/ALEX2k5-777/Air-Quality-Model-</a></div>
+    <div class="job-title">3. VibePlayer — Media & Audio Player Application 🎵</div>
+    <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/vibeplayer" target="_blank">github.com/Alexcvarghese/vibeplayer</a></div>
     <ul>
-      <li>Developed a machine learning web application to predict Air Quality Index. Implemented data preprocessing, model training, and integration with a Streamlit interface.</li>
+      <li>Modern audio and media player application designed for seamless playback, playlist organization, and custom audio visualizer controls.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">4. AGRIGO — Agricultural Management Web App 🌾</div>
+    <div class="job-title">4. Air Quality Index (AQI) Prediction Web App 🍃</div>
+    <div class="institution">Akira Software Solutions Pvt Ltd, Technopark - Trivandrum | GitHub: <a href="https://github.com/Alexcvarghese/Air-Quality-Model-" target="_blank">github.com/Alexcvarghese/Air-Quality-Model-</a></div>
+    <ul>
+      <li>Machine learning web application to predict Air Quality Index. Implemented data preprocessing, model training, and integration with a Streamlit interface.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="job-title">5. AGRIGO — Agricultural Management Web App 🌾</div>
     <div class="institution">Academic / Custom AgriTech Platform</div>
     <ul>
-      <li>Developed a dynamic agricultural management platform to help farmers track field data and optimize irrigation practices with real-time weather APIs and secure multi-role auth.</li>
+      <li>Dynamic agricultural management platform to help farmers track field data and optimize irrigation practices with real-time weather APIs and secure multi-role auth.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">5. Fly-Vezhambal — Android 2D Arcade Game App 🎮</div>
-    <div class="institution">GitHub: <a href="https://github.com/ALEX2k5-777/fly-vezhambal" target="_blank">github.com/ALEX2k5-777/fly-vezhambal</a></div>
+    <div class="job-title">6. Fly-Vezhambal — Android 2D Arcade Game App 🎮</div>
+    <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/fly-vezhambal" target="_blank">github.com/Alexcvarghese/fly-vezhambal</a></div>
     <ul>
-      <li>Developed an Android 2D arcade game application inspired by Flappy Bird, featuring custom player flight physics, collision detection, and high score system.</li>
+      <li>Android 2D arcade game application inspired by Flappy Bird, featuring custom player flight physics, collision detection, and high score system.</li>
     </ul>
   </div>
 
   <h2>Technical Skills & Achievements</h2>
   <ul>
-    <li><b>Programming Languages:</b> Python, Java, C++, JavaScript, HTML5/CSS3</li>
-    <li><b>Software & Game Dev:</b> Audio MIR & DSP (Librosa, Web Audio API), Android 2D Game Dev, Streamlit, Predictive Modeling</li>
+    <li><b>Programming Languages:</b> Python, JavaScript, Java, C++, HTML5/CSS3</li>
+    <li><b>Computer Vision & Audio:</b> MediaPipe Hands, Web Audio API, Audio MIR & DSP (Librosa), Streamlit, Predictive ML Modeling</li>
+    <li><b>Developer Tools:</b> Git, GitHub, VS Code, Android Studio</li>
     <li><b>Soft Skills:</b> Teamwork & Collaboration, Responsibility, Self Learner, Problem Solving</li>
     <li><b>Hackathon Achievement:</b> 🏆 <b>Winner of i_hack 4.0</b> @ Saintgits College</li>
   </ul>
@@ -125,7 +133,7 @@ resume_html = """<!DOCTYPE html>
 
   <h2>Creative Pursuits & Differentiators</h2>
   <ul>
-    <li><b>Music:</b> Keyboardist & Cajón / Clapbox acoustic percussionist (inspired the architecture of <i>Alexa Player</i> and <i>VibePlayer</i> audio systems).</li>
+    <li><b>Music:</b> Keyboardist & Cajón / Clapbox acoustic percussionist (inspired the architecture of <i>AirChord Studio</i>, <i>Alexa Player</i> and <i>VibePlayer</i> audio systems).</li>
     <li><b>Photography:</b> Landscape, portrait & visual storyteller (<a href="https://www.instagram.com/click_by_alex/" target="_blank">@click_by_alex</a>).</li>
   </ul>
 </body>
@@ -135,10 +143,10 @@ resume_html = """<!DOCTYPE html>
 resume_txt = """ALEX C VARGHESE
 MCA STUDENT | SOFTWARE & APPLICATION DEVELOPER
 Email: alexcvarghese777@gmail.com | Phone: +91 9747315186 | Location: Alappuzha, Kuttanad, Kerala
-LinkedIn: linkedin.com/in/alex-c-varghese-038581358 | GitHub: github.com/ALEX2k5-777 | Portfolio: alex2k5-777.github.io
+LinkedIn: linkedin.com/in/alex-c-varghese-038581358 | GitHub: github.com/Alexcvarghese | Portfolio: alexcvarghese.github.io
 
 SUMMARY
-Motivated MCA student at Amal Jyothi College of Engineering (BCA Graduate from Saintgits College of Applied Science). Winner of i_hack 4.0 Hackathon at Saintgits College. Experienced in software & mobile game development, audio MIR tools, ML web applications, and predictive data models. Strong foundation in Python, C++, Java, JavaScript, and Web Audio APIs.
+Motivated MCA student at Amal Jyothi College of Engineering (BCA Graduate from Saintgits College of Applied Science). Winner of i_hack 4.0 Hackathon at Saintgits College. Experienced in AI computer vision, software & mobile game development, audio MIR tools, ML web applications, and predictive data models. Strong foundation in Python, JavaScript, C++, Java, MediaPipe, and Web Audio APIs.
 
 EDUCATION
 • Master of Computer Applications (MCA) — Amal Jyothi College of Engineering, Kanjirappally (2026 – Present)
@@ -148,20 +156,22 @@ EDUCATION
 • 10th Standard (SSLC) — St George HSS, Muttar (2020 – 2021, Score: Full A+)
 
 PROJECTS
-1. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide (github.com/ALEX2k5-777/alexa-player)
-   - Developed an intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer.
-2. VibePlayer — Media & Audio Player Application (github.com/ALEX2k5-777/vibeplayer)
-   - Developed a modern audio player with playlist management, custom audio visualizer, and multi-format playback controls.
-3. Air Quality Index (AQI) Prediction Web App — Akira Software Solutions (github.com/ALEX2k5-777/Air-Quality-Model-)
-   - Developed an ML web application to predict AQI using Python, data preprocessing, and Streamlit UI.
-4. AGRIGO — Agricultural Management Web App
-   - Developed a dynamic agricultural management platform with real-time weather APIs and secure multi-role authentication.
-5. Fly-Vezhambal — Android 2D Arcade Game App (github.com/ALEX2k5-777/fly-vezhambal)
-   - Developed an Android 2D arcade game application inspired by Flappy Bird, featuring custom player flight physics, collision detection, and high score system.
+1. AirChord Studio — Real-Time Hand Gesture Synthesizer (github.com/Alexcvarghese/open_cam_music)
+   - Zero-latency computer vision musical instrument tracking 21 skeletal hand landmarks via MediaPipe Hands to synthesize polyphonic chord progressions via Web Audio API.
+2. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide (github.com/Alexcvarghese/alexa-player)
+   - Intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer.
+3. VibePlayer — Media & Audio Player Application (github.com/Alexcvarghese/vibeplayer)
+   - Modern audio player with playlist management, custom audio visualizer, and multi-format playback controls.
+4. Air Quality Index (AQI) Prediction Web App — Akira Software Solutions (github.com/Alexcvarghese/Air-Quality-Model-)
+   - ML web application to predict AQI using Python, data preprocessing, and Streamlit UI.
+5. AGRIGO — Agricultural Management Web App
+   - Dynamic agricultural management platform with real-time weather APIs and secure multi-role authentication.
+6. Fly-Vezhambal — Android 2D Arcade Game App (github.com/Alexcvarghese/fly-vezhambal)
+   - Android 2D arcade game application inspired by Flappy Bird, featuring custom player flight physics, collision detection, and high score system.
 
 TECHNICAL SKILLS & ACHIEVEMENTS
-• Programming Languages: Python, Java, C++, JavaScript, HTML5/CSS3
-• Software & Game Dev: Audio MIR & DSP (Librosa, Web Audio API), Android 2D Game Dev, Streamlit, Predictive Modeling
+• Programming Languages: Python, JavaScript, Java, C++, HTML5/CSS3
+• Frameworks & Tech: MediaPipe Hands, Web Audio API, Audio MIR & DSP (Librosa), Streamlit, Predictive Modeling
 • Soft Skills: Teamwork & Collaboration, Responsibility, Self Learner, Problem Solving
 • Hackathon Achievement: Winner of i_hack 4.0 @ Saintgits College
 
@@ -171,7 +181,7 @@ CERTIFICATIONS
 • Basics of Python — Infosys Springboard
 
 CREATIVE PURSUITS & EXTRACURRICULAR
-• Music: Keyboardist & Cajón / Clapbox percussionist (inspired the development of Alexa Player audio tools)
+• Music: Keyboardist & Cajón / Clapbox percussionist (inspired the development of AirChord Studio & Alexa Player)
 • Photography: Landscape, nature & visual storyteller (Instagram: @click_by_alex)
 """
 
@@ -181,4 +191,4 @@ with open("Alex_C_Varghese_Resume.html", "w", encoding="utf-8") as f:
 with open("Alex_C_Varghese_Resume.txt", "w", encoding="utf-8") as f:
     f.write(resume_txt)
 
-print("Generated Alex_C_Varghese_Resume.html and Alex_C_Varghese_Resume.txt with Alexa Player successfully!")
+print("Generated Alex_C_Varghese_Resume.html and Alex_C_Varghese_Resume.txt with AirChord Studio successfully!")
