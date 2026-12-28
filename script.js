@@ -282,19 +282,21 @@ function initConsole() {
 `,
     skills: `
 <div class="text-zinc-300 space-y-1">
-  <div>• <strong class="text-white">Languages:</strong> Python, JavaScript, Java, C++, HTML5/CSS3</div>
-  <div>• <strong class="text-white">Computer Vision & Audio:</strong> MediaPipe Hands, Web Audio API, Librosa (Audio MIR, CQT), Streamlit</div>
+  <div>• <strong class="text-white">Languages:</strong> Python, JavaScript, Java, C++, SQL, HTML5/CSS3</div>
+  <div>• <strong class="text-white">Full-Stack & DB:</strong> React, Vite, Bootstrap 5, Node.js, Express, MySQL 8</div>
+  <div>• <strong class="text-white">CV, AI & Audio:</strong> MediaPipe Hands, Web Audio API, Librosa (Audio MIR, CQT), Streamlit</div>
   <div>• <strong class="text-white">Developer Tools:</strong> Git, GitHub, VS Code, Android Studio</div>
 </div>
 `,
     projects: `
 <div class="text-zinc-300 space-y-1.5">
-  <div>1. <strong class="text-white">AirChord Studio</strong>: AI Hand Gesture Synthesizer (<a href="https://alexcvarghese.github.io/open_cam_music/" target="_blank" class="text-emerald-400 underline">live demo</a> • <a href="https://github.com/alexcvarghese/open_cam_music" target="_blank" class="text-blue-400 underline">github</a>)</div>
-  <div>2. <strong class="text-white">Alexa Player</strong>: Audio MIR & 3D Virtual Piano Guide (<a href="https://alexcvarghese.github.io/alexa-player/" target="_blank" class="text-emerald-400 underline">live demo</a> • <a href="https://github.com/alexcvarghese/alexa-player" target="_blank" class="text-blue-400 underline">github</a>)</div>
-  <div>3. <strong class="text-white">VibePlayer</strong>: Audio player with real-time visualizers (<a href="https://github.com/alexcvarghese/vibeplayer" target="_blank" class="text-blue-400 underline">github</a>)</div>
-  <div>4. <strong class="text-white">AQI Predictor</strong>: ML Web App built at Akira Software Solutions (<a href="https://github.com/alexcvarghese/Air-Quality-Model-" target="_blank" class="text-blue-400 underline">github</a>)</div>
-  <div>5. <strong class="text-white">AGRIGO</strong>: Agricultural management web platform with weather APIs</div>
-  <div>6. <strong class="text-white">Fly-Vezhambal</strong>: Android 2D arcade mobile game (<a href="https://github.com/alexcvarghese/fly-vezhambal" target="_blank" class="text-blue-400 underline">github</a>)</div>
+  <div>1. <strong class="text-white">SchoolSphere</strong>: Multi-School Website Platform & Admin CMS — React, Express & MySQL (<a href="https://github.com/Alexcvarghese/SchoolSphere" target="_blank" class="text-blue-400 underline">github</a>)</div>
+  <div>2. <strong class="text-white">AirChord Studio</strong>: AI Hand Gesture Synthesizer (<a href="https://alexcvarghese.github.io/open_cam_music/" target="_blank" class="text-emerald-400 underline">live demo</a> • <a href="https://github.com/alexcvarghese/open_cam_music" target="_blank" class="text-blue-400 underline">github</a>)</div>
+  <div>3. <strong class="text-white">Alexa Player</strong>: Audio MIR & 3D Virtual Piano Guide (<a href="https://alexcvarghese.github.io/alexa-player/" target="_blank" class="text-emerald-400 underline">live demo</a> • <a href="https://github.com/alexcvarghese/alexa-player" target="_blank" class="text-blue-400 underline">github</a>)</div>
+  <div>4. <strong class="text-white">VibePlayer</strong>: Audio player with real-time visualizers (<a href="https://github.com/alexcvarghese/vibeplayer" target="_blank" class="text-blue-400 underline">github</a>)</div>
+  <div>5. <strong class="text-white">AQI Predictor</strong>: ML Web App built at Akira Software Solutions (<a href="https://github.com/alexcvarghese/Air-Quality-Model-" target="_blank" class="text-blue-400 underline">github</a>)</div>
+  <div>6. <strong class="text-white">AGRIGO</strong>: Agricultural management web platform with weather APIs</div>
+  <div>7. <strong class="text-white">Fly-Vezhambal</strong>: Android 2D arcade mobile game (<a href="https://github.com/alexcvarghese/fly-vezhambal" target="_blank" class="text-blue-400 underline">github</a>)</div>
 </div>
 `,
     contact: `
@@ -386,8 +388,8 @@ function initProjectFilters() {
       const filterVal = btn.getAttribute('data-filter');
 
       projectCards.forEach(card => {
-        const cat = card.getAttribute('data-category');
-        if (filterVal === 'all' || cat === filterVal) {
+        const categories = (card.getAttribute('data-category') || '').split(/\s+/).filter(Boolean);
+        if (filterVal === 'all' || categories.includes(filterVal)) {
           card.style.display = 'flex';
           card.classList.add('revealed');
         } else {

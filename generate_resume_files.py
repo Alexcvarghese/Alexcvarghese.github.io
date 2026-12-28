@@ -1,4 +1,4 @@
-# Python script to generate resume files with 6 distinct projects (AirChord Studio, Alexa Player, VibePlayer, AQI Model, AGRIGO, Fly-Vezhambal)
+# Python script to generate resume files with 7 distinct projects (SchoolSphere, AirChord Studio, Alexa Player, VibePlayer, AQI Model, AGRIGO, Fly-Vezhambal)
 
 resume_html = """<!DOCTYPE html>
 <html lang="en">
@@ -73,42 +73,49 @@ resume_html = """<!DOCTYPE html>
 
   <h2>Projects</h2>
   <div>
-    <div class="job-title">1. AirChord Studio — Real-Time Hand Gesture Synthesizer 🖐️🎶</div>
+    <div class="job-title">1. SchoolSphere — Multi-School Website Platform & Admin CMS 🏫</div>
+    <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/SchoolSphere" target="_blank">github.com/Alexcvarghese/SchoolSphere</a></div>
+    <ul>
+      <li>Full-stack multi-tenant CMS built with React 18, Vite, Bootstrap 5, Node.js, Express, and a normalized 33-table MySQL 8 schema. Supports 24+ dynamic public pages per school, live theming, RBAC (Super Admin, School Admin, Editor, Viewer), strict school_id isolation, bcrypt auth, HTTP-only sessions, CSRF protection, and Multer media management.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="job-title">2. AirChord Studio — Real-Time Hand Gesture Synthesizer 🖐️🎶</div>
     <div class="institution">Live App: <a href="https://alexcvarghese.github.io/open_cam_music/" target="_blank">alexcvarghese.github.io/open_cam_music/</a> | GitHub: <a href="https://github.com/Alexcvarghese/open_cam_music" target="_blank">github.com/Alexcvarghese/open_cam_music</a></div>
     <ul>
       <li>High-performance, zero-latency computer vision musical instrument. Tracks 21 hand landmarks in real time using MediaPipe Hands and continuously synthesizes rich polyphonic chords and audio filters using Web Audio API with DroidCam phone webcam support.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">2. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide 🎹</div>
+    <div class="job-title">3. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide 🎹</div>
     <div class="institution">Live App: <a href="https://alexcvarghese.github.io/alexa-player/" target="_blank">alexcvarghese.github.io/alexa-player/</a> | GitHub: <a href="https://github.com/Alexcvarghese/alexa-player" target="_blank">github.com/Alexcvarghese/alexa-player</a></div>
     <ul>
       <li>Intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer highlighting key fingerings in real time.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">3. VibePlayer — Media & Audio Player Application 🎵</div>
+    <div class="job-title">4. VibePlayer — Media & Audio Player Application 🎵</div>
     <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/vibeplayer" target="_blank">github.com/Alexcvarghese/vibeplayer</a></div>
     <ul>
       <li>Modern audio and media player application designed for seamless playback, playlist organization, and custom audio visualizer controls.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">4. Air Quality Index (AQI) Prediction Web App 🍃</div>
+    <div class="job-title">5. Air Quality Index (AQI) Prediction Web App 🍃</div>
     <div class="institution">Akira Software Solutions Pvt Ltd, Technopark - Trivandrum | GitHub: <a href="https://github.com/Alexcvarghese/Air-Quality-Model-" target="_blank">github.com/Alexcvarghese/Air-Quality-Model-</a></div>
     <ul>
       <li>Machine learning web application to predict Air Quality Index. Implemented data preprocessing, model training, and integration with a Streamlit interface.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">5. AGRIGO — Agricultural Management Web App 🌾</div>
+    <div class="job-title">6. AGRIGO — Agricultural Management Web App 🌾</div>
     <div class="institution">Academic / Custom AgriTech Platform</div>
     <ul>
       <li>Dynamic agricultural management platform to help farmers track field data and optimize irrigation practices with real-time weather APIs and secure multi-role auth.</li>
     </ul>
   </div>
   <div>
-    <div class="job-title">6. Fly-Vezhambal — Android 2D Arcade Game App 🎮</div>
+    <div class="job-title">7. Fly-Vezhambal — Android 2D Arcade Game App 🎮</div>
     <div class="institution">GitHub: <a href="https://github.com/Alexcvarghese/fly-vezhambal" target="_blank">github.com/Alexcvarghese/fly-vezhambal</a></div>
     <ul>
       <li>Android 2D arcade game application inspired by Flappy Bird, featuring custom player flight physics, collision detection, and high score system.</li>
@@ -117,7 +124,8 @@ resume_html = """<!DOCTYPE html>
 
   <h2>Technical Skills & Achievements</h2>
   <ul>
-    <li><b>Programming Languages:</b> Python, JavaScript, Java, C++, HTML5/CSS3</li>
+    <li><b>Programming Languages:</b> Python, JavaScript, Java, C++, SQL, HTML5/CSS3</li>
+    <li><b>Full-Stack & Databases:</b> React 18, Vite, Bootstrap 5, Node.js, Express, MySQL 8, REST APIs, RBAC</li>
     <li><b>Computer Vision & Audio:</b> MediaPipe Hands, Web Audio API, Audio MIR & DSP (Librosa), Streamlit, Predictive ML Modeling</li>
     <li><b>Developer Tools:</b> Git, GitHub, VS Code, Android Studio</li>
     <li><b>Soft Skills:</b> Teamwork & Collaboration, Responsibility, Self Learner, Problem Solving</li>
@@ -156,21 +164,24 @@ EDUCATION
 • 10th Standard (SSLC) — St George HSS, Muttar (2020 – 2021, Score: Full A+)
 
 PROJECTS
-1. AirChord Studio — Real-Time Hand Gesture Synthesizer (Live: alexcvarghese.github.io/open_cam_music/ | GitHub: github.com/Alexcvarghese/open_cam_music)
+1. SchoolSphere — Multi-School Website Platform & Admin CMS (GitHub: github.com/Alexcvarghese/SchoolSphere)
+   - Full-stack multi-tenant CMS built with React 18, Vite, Bootstrap 5, Node.js, Express, and a 33-table MySQL 8 schema with RBAC, strict school_id isolation, HTTP-only sessions, CSRF protection, and Multer uploads.
+2. AirChord Studio — Real-Time Hand Gesture Synthesizer (Live: alexcvarghese.github.io/open_cam_music/ | GitHub: github.com/Alexcvarghese/open_cam_music)
    - Zero-latency computer vision musical instrument tracking 21 skeletal hand landmarks via MediaPipe Hands to synthesize polyphonic chord progressions via Web Audio API.
-2. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide (Live: alexcvarghese.github.io/alexa-player/ | GitHub: github.com/Alexcvarghese/alexa-player)
+3. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide (Live: alexcvarghese.github.io/alexa-player/ | GitHub: github.com/Alexcvarghese/alexa-player)
    - Intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer.
-3. VibePlayer — Media & Audio Player Application (github.com/Alexcvarghese/vibeplayer)
+4. VibePlayer — Media & Audio Player Application (github.com/Alexcvarghese/vibeplayer)
    - Modern audio player with playlist management, custom audio visualizer, and multi-format playback controls.
-4. Air Quality Index (AQI) Prediction Web App — Akira Software Solutions (github.com/Alexcvarghese/Air-Quality-Model-)
+5. Air Quality Index (AQI) Prediction Web App — Akira Software Solutions (github.com/Alexcvarghese/Air-Quality-Model-)
    - ML web application to predict AQI using Python, data preprocessing, and Streamlit UI.
-5. AGRIGO — Agricultural Management Web App
+6. AGRIGO — Agricultural Management Web App
    - Dynamic agricultural management platform with real-time weather APIs and secure multi-role authentication.
-6. Fly-Vezhambal — Android 2D Arcade Game App (github.com/Alexcvarghese/fly-vezhambal)
+7. Fly-Vezhambal — Android 2D Arcade Game App (github.com/Alexcvarghese/fly-vezhambal)
    - Android 2D arcade game application inspired by Flappy Bird, featuring custom player flight physics, collision detection, and high score system.
 
 TECHNICAL SKILLS & ACHIEVEMENTS
-• Programming Languages: Python, JavaScript, Java, C++, HTML5/CSS3
+• Programming Languages: Python, JavaScript, Java, C++, SQL, HTML5/CSS3
+• Full-Stack & Databases: React 18, Vite, Bootstrap 5, Node.js, Express, MySQL 8, REST APIs, RBAC
 • Frameworks & Tech: MediaPipe Hands, Web Audio API, Audio MIR & DSP (Librosa), Streamlit, Predictive Modeling
 • Soft Skills: Teamwork & Collaboration, Responsibility, Self Learner, Problem Solving
 • Hackathon Achievement: Winner of i_hack 4.0 @ Saintgits College
@@ -191,4 +202,4 @@ with open("Alex_C_Varghese_Resume.html", "w", encoding="utf-8") as f:
 with open("Alex_C_Varghese_Resume.txt", "w", encoding="utf-8") as f:
     f.write(resume_txt)
 
-print("Generated Alex_C_Varghese_Resume.html and Alex_C_Varghese_Resume.txt with AirChord Studio successfully!")
+print("Generated Alex_C_Varghese_Resume.html and Alex_C_Varghese_Resume.txt with SchoolSphere successfully!")

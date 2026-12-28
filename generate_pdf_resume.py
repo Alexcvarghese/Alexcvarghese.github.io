@@ -51,27 +51,31 @@ story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor('#cbd5e
 story.append(Paragraph("PROJECTS", heading_style))
 story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor('#cbd5e1'), spaceBefore=2, spaceAfter=2))
 
-story.append(Paragraph("<b>1. AirChord Studio — Real-Time Hand Gesture Synthesizer 🖐️</b> [<a href='https://alexcvarghese.github.io/open_cam_music/' color='#059669'><u>Live Demo</u></a> | <a href='https://github.com/Alexcvarghese/open_cam_music' color='#0284c7'><u>GitHub</u></a>]", bold_style))
+story.append(Paragraph("<b>1. SchoolSphere — Multi-School Website Platform & Admin CMS 🏫</b> [<a href='https://github.com/Alexcvarghese/SchoolSphere' color='#0284c7'><u>GitHub</u></a>]", bold_style))
+story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;Multi-tenant CMS built with React 18, Vite, Bootstrap 5, Node.js, Express, and a 33-table MySQL 8 schema featuring RBAC, strict school_id isolation, HTTP-only sessions, CSRF protection, and Multer media management.", body_style))
+story.append(Spacer(1, 1))
+
+story.append(Paragraph("<b>2. AirChord Studio — Real-Time Hand Gesture Synthesizer 🖐️</b> [<a href='https://alexcvarghese.github.io/open_cam_music/' color='#059669'><u>Live Demo</u></a> | <a href='https://github.com/Alexcvarghese/open_cam_music' color='#0284c7'><u>GitHub</u></a>]", bold_style))
 story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;Computer vision musical instrument tracking 21 skeletal hand landmarks via MediaPipe Hands to synthesize polyphonic chords and filters using Web Audio API.", body_style))
 story.append(Spacer(1, 1))
 
-story.append(Paragraph("<b>2. Alexa Player — Smart Audio Analyzer & Keyboard Guide 🎹</b> [<a href='https://alexcvarghese.github.io/alexa-player/' color='#059669'><u>Live Demo</u></a> | <a href='https://github.com/Alexcvarghese/alexa-player' color='#0284c7'><u>GitHub</u></a>]", bold_style))
+story.append(Paragraph("<b>3. Alexa Player — Smart Audio Analyzer & Keyboard Guide 🎹</b> [<a href='https://alexcvarghese.github.io/alexa-player/' color='#059669'><u>Live Demo</u></a> | <a href='https://github.com/Alexcvarghese/alexa-player' color='#0284c7'><u>GitHub</u></a>]", bold_style))
 story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;Intelligent audio MIR web app extracting song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer.", body_style))
 story.append(Spacer(1, 1))
 
-story.append(Paragraph("<b>3. VibePlayer — Media & Audio Player Application 🎵</b> (<a href='https://github.com/Alexcvarghese/vibeplayer' color='#0284c7'><u>github.com/Alexcvarghese/vibeplayer</u></a>)", bold_style))
+story.append(Paragraph("<b>4. VibePlayer — Media & Audio Player Application 🎵</b> (<a href='https://github.com/Alexcvarghese/vibeplayer' color='#0284c7'><u>github.com/Alexcvarghese/vibeplayer</u></a>)", bold_style))
 story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;Modern audio player with playlist management, custom audio visualizer, and multi-format playback controls.", body_style))
 story.append(Spacer(1, 1))
 
-story.append(Paragraph("<b>4. Air Quality Index (AQI) Prediction Web App 🍃</b> — <i>Akira Software Solutions</i> (<a href='https://github.com/Alexcvarghese/Air-Quality-Model-' color='#0284c7'><u>github.com/Alexcvarghese/Air-Quality-Model-</u></a>)", bold_style))
+story.append(Paragraph("<b>5. Air Quality Index (AQI) Prediction Web App 🍃</b> — <i>Akira Software Solutions</i> (<a href='https://github.com/Alexcvarghese/Air-Quality-Model-' color='#0284c7'><u>github.com/Alexcvarghese/Air-Quality-Model-</u></a>)", bold_style))
 story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;ML web application to predict AQI using Python, data preprocessing, and Streamlit UI.", body_style))
 story.append(Spacer(1, 1))
 
-story.append(Paragraph("<b>5. AGRIGO — Agricultural Management Web App 🌾</b>", bold_style))
+story.append(Paragraph("<b>6. AGRIGO — Agricultural Management Web App 🌾</b>", bold_style))
 story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;Dynamic agricultural management platform with real-time weather APIs and secure multi-role authentication.", body_style))
 story.append(Spacer(1, 1))
 
-story.append(Paragraph("<b>6. Fly-Vezhambal — Android 2D Arcade Game App 🎮</b> (<a href='https://github.com/Alexcvarghese/fly-vezhambal' color='#0284c7'><u>github.com/Alexcvarghese/fly-vezhambal</u></a>)", bold_style))
+story.append(Paragraph("<b>7. Fly-Vezhambal — Android 2D Arcade Game App 🎮</b> (<a href='https://github.com/Alexcvarghese/fly-vezhambal' color='#0284c7'><u>github.com/Alexcvarghese/fly-vezhambal</u></a>)", bold_style))
 story.append(Paragraph("&nbsp;&nbsp;&nbsp;&nbsp;Android 2D arcade game application inspired by Flappy Bird, featuring custom player physics, collision detection, and high score system.", body_style))
 story.append(Spacer(1, 2))
 
@@ -79,7 +83,8 @@ story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor('#cbd5e
 story.append(Paragraph("TECHNICAL SKILLS & ACHIEVEMENTS", heading_style))
 story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor('#cbd5e1'), spaceBefore=2, spaceAfter=2))
 
-story.append(Paragraph("<b>• Programming Languages:</b> Python, JavaScript, Java, C++, HTML5/CSS3", body_style))
+story.append(Paragraph("<b>• Programming Languages:</b> Python, JavaScript, Java, C++, SQL, HTML5/CSS3", body_style))
+story.append(Paragraph("<b>• Full-Stack & Databases:</b> React 18, Vite, Bootstrap 5, Node.js, Express, MySQL 8, REST APIs, RBAC", body_style))
 story.append(Paragraph("<b>• Computer Vision & Audio:</b> MediaPipe Hands, Web Audio API, Audio MIR & DSP (Librosa), Streamlit, Predictive Modeling", body_style))
 story.append(Paragraph("<b>• Soft Skills:</b> Teamwork & Collaboration, Responsibility, Self Learner, Problem Solving", body_style))
 story.append(Paragraph("<b>• Hackathon Achievement:</b> 🏆 <b>Winner of i_hack 4.0</b> @ Saintgits College", body_style))
@@ -101,4 +106,4 @@ story.append(Paragraph("• <b>Build a Machine Learning Web App with Streamlit &
 story.append(Paragraph("• <b>Introduction to Artificial Intelligence (AI)</b> — <i>IBM</i> | <b>Basics of Python</b> — <i>Infosys Springboard</i>", body_style))
 
 doc.build(story)
-print(f"Regenerated {pdf_filename} with AirChord Studio successfully!")
+print(f"Regenerated {pdf_filename} with SchoolSphere successfully!")

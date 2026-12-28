@@ -14,21 +14,24 @@ EDUCATION
 • 10th Standard (SSLC) — St George HSS, Muttar (2020 – 2021, Score: Full A+)
 
 PROJECTS
-1. AirChord Studio — Real-Time Hand Gesture Synthesizer (Live: alexcvarghese.github.io/open_cam_music/ | GitHub: github.com/Alexcvarghese/open_cam_music)
+1. SchoolSphere — Multi-School Website Platform & Admin CMS (GitHub: github.com/Alexcvarghese/SchoolSphere)
+   - Full-stack multi-tenant CMS built with React 18, Vite, Bootstrap 5, Node.js, Express, and a 33-table MySQL 8 schema with RBAC, strict school_id isolation, HTTP-only sessions, CSRF protection, and Multer uploads.
+2. AirChord Studio — Real-Time Hand Gesture Synthesizer (Live: alexcvarghese.github.io/open_cam_music/ | GitHub: github.com/Alexcvarghese/open_cam_music)
    - Zero-latency computer vision musical instrument tracking 21 skeletal hand landmarks via MediaPipe Hands to synthesize polyphonic chord progressions via Web Audio API.
-2. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide (Live: alexcvarghese.github.io/alexa-player/ | GitHub: github.com/Alexcvarghese/alexa-player)
+3. Alexa Player — Smart Audio Analyzer & Beginner Keyboard Guide (Live: alexcvarghese.github.io/alexa-player/ | GitHub: github.com/Alexcvarghese/alexa-player)
    - Intelligent audio MIR web app that extracts song BPM, time signature, and chord progressions with a 3D interactive virtual piano keyboard visualizer.
-3. VibePlayer — Media & Audio Player Application (github.com/Alexcvarghese/vibeplayer)
+4. VibePlayer — Media & Audio Player Application (github.com/Alexcvarghese/vibeplayer)
    - Modern audio player with playlist management, custom audio visualizer, and multi-format playback controls.
-4. Air Quality Index (AQI) Prediction Web App — Akira Software Solutions (github.com/Alexcvarghese/Air-Quality-Model-)
+5. Air Quality Index (AQI) Prediction Web App — Akira Software Solutions (github.com/Alexcvarghese/Air-Quality-Model-)
    - ML web application to predict AQI using Python, data preprocessing, and Streamlit UI.
-5. AGRIGO — Agricultural Management Web App
+6. AGRIGO — Agricultural Management Web App
    - Dynamic agricultural management platform with real-time weather APIs and secure multi-role authentication.
-6. Fly-Vezhambal — Android 2D Arcade Game App (github.com/Alexcvarghese/fly-vezhambal)
+7. Fly-Vezhambal — Android 2D Arcade Game App (github.com/Alexcvarghese/fly-vezhambal)
    - Android 2D arcade game application inspired by Flappy Bird, featuring custom player flight physics, collision detection, and high score system.
 
 TECHNICAL SKILLS & ACHIEVEMENTS
-• Programming Languages: Python, JavaScript, Java, C++, HTML5/CSS3
+• Programming Languages: Python, JavaScript, Java, C++, SQL, HTML5/CSS3
+• Full-Stack & Databases: React 18, Vite, Bootstrap 5, Node.js, Express, MySQL 8, REST APIs, RBAC
 • Frameworks & Tech: MediaPipe Hands, Web Audio API, Audio MIR & DSP (Librosa), Streamlit, Predictive Modeling
 • Soft Skills: Teamwork & Collaboration, Responsibility, Self Learner, Problem Solving
 • Hackathon Achievement: Winner of i_hack 4.0 @ Saintgits College
